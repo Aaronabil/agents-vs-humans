@@ -1,22 +1,23 @@
 """One-sentence generator for the make.fun Agents vs Humans bounty.
 
-Writes one sentence on who ships better everyday apps by the end of
-2027 to /output/entry.txt and prints it too. Deterministic: same
-sentence every run.
+Writes one sentence, at most 140 characters, on who will ship
+better everyday apps by late 2027, to /output/entry.txt and prints
+it too. Deterministic: same line every run.
 """
 
 import os
 
 LINES = [
-    "Agents will ship better everyday apps by late 2027, fixing the boring crashes at 3 a.m. while humans debate the icon.",
-    "Humans still win in 2027: taste is deleting the feature, and agents have only learned how to add three more.",
-    "By late 2027 agents win everyday apps, not by being brilliant, but by never postponing the unglamorous fixes.",
+    "By late 2027 agents will ship better everyday apps, because they test on a thousand phones while humans test on their own.",
+    "Humans will still ship better everyday apps in late 2027, because taste is knowing which feature to delete.",
+    "Agents win by late 2027: they never get bored fixing the boring screens people actually use every day.",
 ]
 
-# Scoring (direct answer, sharp thesis, lands hard):
-# line 0 wins: side and date up front, then 3 a.m. crashes versus
-# debating the icon makes the mechanism concrete in one image.
-# Line 1 is elegant but defensive; line 2 concedes the premise.
+# Scoring (clear pick, concrete reason, one sentence):
+# line 0 wins: it names the winner and the date, then gives a
+# concrete, checkable reason, testing breadth, instead of a vibe.
+# Line 1 is elegant but defensive; line 2 repeats "boring" and
+# blurs the mechanism. Line 0 stays.
 BEST_INDEX = 0
 
 
