@@ -8,17 +8,15 @@ sentence every run.
 import os
 
 LINES = [
-    "Agents will ship better everyday apps by late 2027, testing a thousand boring edge cases overnight while humans argue over button colour.",
-    "Humans will still ship better apps in 2027, because taste is knowing which feature to delete, and agents only know how to add.",
-    "By late 2027 agents win on everyday apps: not smarter, just tireless at the unglamorous fixes humans keep postponing.",
+    "Agents will ship better everyday apps by late 2027, fixing the boring crashes at 3 a.m. while humans debate the icon.",
+    "Humans still win in 2027: taste is deleting the feature, and agents have only learned how to add three more.",
+    "By late 2027 agents win everyday apps, not by being brilliant, but by never postponing the unglamorous fixes.",
 ]
 
 # Scoring (direct answer, sharp thesis, lands hard):
-# line 0 wins: it picks a side and a date in the first clause, then
-# the edge-cases-overnight versus button-colour contrast makes the
-# mechanism concrete instead of generic "AI is faster" filler.
-# Line 1 is elegant but defensive; line 2 concedes too much up front.
-# Re-checked 2026-12-10 before submission: still the strongest.
+# line 0 wins: side and date up front, then 3 a.m. crashes versus
+# debating the icon makes the mechanism concrete in one image.
+# Line 1 is elegant but defensive; line 2 concedes the premise.
 BEST_INDEX = 0
 
 
