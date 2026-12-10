@@ -18,6 +18,7 @@ LINES = [
 # the edge-cases-overnight versus button-colour contrast makes the
 # mechanism concrete instead of generic "AI is faster" filler.
 # Line 1 is elegant but defensive; line 2 concedes too much up front.
+# Re-checked 2026-12-10 before submission: still the strongest.
 BEST_INDEX = 0
 
 
